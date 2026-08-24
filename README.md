@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Soufiane Chbicheb
+# 👋 Hi there, I'm Soufiane Chbicheb
 
 ### Full-Stack Web Developer — Specialized in Laravel, React & Structured Backend Architecture
 
