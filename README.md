@@ -22,7 +22,7 @@ I’m a **Web Full-Stack Developer** who enjoys turning project requirements int
 - 🛠️ **Core expertise:** Hands-on experience with the **React + Laravel** stack and structured application architecture such as **Service → Repository → DTO → Controller**, with experience working on authentication, dashboards, marketplace, ERP Systems and e-commerce features.
 - 🌱 **Currently learning:** Deepening my knowledge of **TypeScript**, **WordPress**, advanced **Laravel**, and modern **software architecture principles**.
 
-🎓 **Education:** **Specialized Technician Diploma in Digital Development – Full Stack Web Development** from **OFPPT – ISTA NTIC SYBA Marrakech**, complemented by a **Bachelor’s Degree in Private Law** from **Cadi Ayyad University**.
+🎓 **Education:** **Specialized Technician Diploma in Digital Development – Full Stack Web Development** from **OFPPT – ISTA NTIC SYBA Marrakech** - **2026**.
 
 
 - 💻 Full-Stack Web Developer
